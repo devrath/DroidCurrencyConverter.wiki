@@ -1,0 +1,32 @@
+![github-header-image (1)](https://github.com/devrath/Droid-Testing-kit/assets/1456191/c91f6378-66a4-466b-bd3c-5483e9d6d6fc)
+
+## `Good test involves`
+* Clear and concise
+* Independent
+* Repeatable
+* Precise
+* Speed
+* Comprehensive
+
+### `Clear and concise`
+* The test case should be easily readable so that it can be easily understood.
+* To write a clear and concise test case, we need to have clean code only then we can write proper test cases.
+* Tests also act as documentation for the code since you can determine the behavior by looking at tests.
+
+### `Independent`
+* Basically tests should be independent meaning say you set a variable in a class with one test and check the variable in another test. This violates rule
+* So we always need to start a fresh state for each test.
+
+### `Repeatable`
+* Iven if we run a test multiple times the output of a test must remain constant.
+* Say if it runs once and does not run another time, It is called a `flaky test`.
+* This indicates that there is some issue with the code.
+
+### `Precise`
+* If a test fails you need to know which part of the test is causing the failure.
+
+### `Speed`
+* A good test runs as fast as possible.
+
+### `Comprensive`
+* Test must include all the scenarios and test cases.

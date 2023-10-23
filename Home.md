@@ -9,6 +9,6 @@
 | [Structure of a test case](https://github.com/devrath/Droid-Testing-kit/wiki/Structure-of-a-test-case) |
 | [Types of tests](https://github.com/devrath/Droid-Testing-kit/wiki/Types-of-tests) |
 | [What makes a good test](https://github.com/devrath/Droid-Testing-kit/wiki/What-makes-a-good-test) |
-
+| [Ambigious questions on tests](https://github.com/devrath/Droid-Testing-kit/wiki/Ambiguous-questions-on-tests) |
 
 </div>

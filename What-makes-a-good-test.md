@@ -29,4 +29,4 @@
 * A good test runs as fast as possible.
 
 ### `Comprensive`
-* Test must include all the scenarios and test cases.
+* Tests must include all the scenarios and test cases.

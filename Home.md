@@ -6,5 +6,7 @@
 | **`Contents`** |
 | ------------------------ |
 | [Why testing is needed](https://github.com/devrath/Droid-Testing-kit/wiki/Why-is-testing-is-needed) |
+| [Structure of a test case](https://github.com/devrath/Droid-Testing-kit/wiki/Structure-of-a-test-case) |
+| [Types of tests]() |
 
 </div>

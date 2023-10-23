@@ -15,9 +15,10 @@
 
 <div align="center">
 
-| **`Setup Contents`** |
+| **`Setup Junit5 Contents`** |
 | ------------------------ |
-| [Setup Junit5](https://github.com/devrath/Droid-Testing-kit/wiki/Setup-%E2%80%90-JUnit%E2%80%905) |
+| [Junit5 - Setup](https://github.com/devrath/Droid-Testing-kit/wiki/JUnit%E2%80%905-%E2%80%90-Setup) |
+| [Junit5 - Repeated tests](https://github.com/devrath/Droid-Testing-kit/wiki/Junit5-%E2%80%90-Repeated-tests) |
 
 </div>
 

@@ -8,25 +8,25 @@
 * Speed
 * Comprehensive
 
-### `Clear and concise`
+#### `Clear and concise`
 * The test case should be easily readable so that it can be easily understood.
 * To write a clear and concise test case, we need to have clean code only then we can write proper test cases.
 * Tests also act as documentation for the code since you can determine the behavior by looking at tests.
 
-### `Independent`
+#### `Independent`
 * Basically tests should be independent meaning say you set a variable in a class with one test and check the variable in another test. This violates rule
 * So we always need to start a fresh state for each test.
 
-### `Repeatable`
+#### `Repeatable`
 * Iven if we run a test multiple times the output of a test must remain constant.
 * Say if it runs once and does not run another time, It is called a `flaky test`.
 * This indicates that there is some issue with the code.
 
-### `Precise`
+#### `Precise`
 * If a test fails you need to know which part of the test is causing the failure.
 
-### `Speed`
+#### `Speed`
 * A good test runs as fast as possible.
 
-### `Comprensive`
+#### `Comprensive`
 * Tests must include all the scenarios and test cases.

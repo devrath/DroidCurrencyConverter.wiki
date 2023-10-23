@@ -3,7 +3,7 @@
 
  <div align="center">
   
-| **`Contents`** |
+| **`Theory Contents`** |
 | ------------------------ |
 | [Why testing is needed](https://github.com/devrath/Droid-Testing-kit/wiki/Why-is-testing-is-needed) |
 | [Structure of a test case](https://github.com/devrath/Droid-Testing-kit/wiki/Structure-of-a-test-case) |
@@ -12,3 +12,14 @@
 | [Ambigious questions on tests](https://github.com/devrath/Droid-Testing-kit/wiki/Ambiguous-questions-on-tests) |
 
 </div>
+
+ <div align="center">
+
+| **`Setup Contents`** |
+| ------------------------ |
+| [Setup Junit5](https://github.com/devrath/Droid-Testing-kit/wiki/Setup-%E2%80%90-JUnit%E2%80%905) |
+
+</div>
+
+
+

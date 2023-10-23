@@ -18,3 +18,7 @@ fun `Add multiple products, total price sum is correct`(){
 * This ensures that the test is successful all the number of times.
 * It is especially useful because it helps to identify the `flaky` tests.
 * `Flaky` tests are the tests that run sometimes and fail sometimes.
+
+## `Output`
+<img width="883" alt="Screenshot 2023-10-23 at 11 39 02 PM" src="https://github.com/devrath/Droid-Testing-kit/assets/1456191/906f798e-89ed-44a9-888b-abd19e4f8160">
+

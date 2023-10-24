@@ -4,7 +4,7 @@
 | ------------------------ |
 | [Projects official Github](https://mockk.io/) |
 | [How it is useful](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#how-it-is-useful) |
-| [When we use relaxed param in mockk]() |
+| [When we use relaxed param in mockk](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#when-we-use-relaxed-param-in-mockk) |
 
 </div>
 
@@ -14,3 +14,8 @@
 * Basically mocking involves using a `mirror version` of the `actual class implementation` and once it is mirrored we can make the methods of that particular class behave as we want so that when the `implementation` of the class is used in another class they return or respond in a particular way.
 
 ## `When we use relaxed param in mockk`
+* Consider the code `mockk()` and compared to another `mockk(relaxed = true)`
+* When `relaxed=true` is used the framework will give random values like `empty`, `false`, etc .. for the functions that contain return types otherwise the return types are not provided, and the mocked instance bay gives an error while running the test.
+* Also we use this when we need the instance and do not bother with specific return types so random return types are fine.
+
+

@@ -20,5 +20,5 @@
 * Also we use this when we need the instance and do not bother with specific return types so random return types are fine.
 
 ## `When to use every{ ... } and when to use coEvery{ ... }`
-* When normal functions are to be invoked we used `every { }`
+* When normal functions are to be invoked we used `every { ... }`
 * When sus[end functions are involved , We use `coEvery{ ... }`

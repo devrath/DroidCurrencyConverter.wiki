@@ -47,8 +47,8 @@
 
 | **`Useful libraries and methodologies`** |
 | ------------------------ |
-| [assertk](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-assertk) |
-| [Test data generators](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-Methodology-%E2%80%90-Test-data-generators) |
+| [Library - assertk](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-assertk) |
+| [Methodology - Test data generators](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-Methodology-%E2%80%90-Test-data-generators) |
 
 </div>
 

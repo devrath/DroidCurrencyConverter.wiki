@@ -3,7 +3,7 @@
 ## `What is a test double`
 A `test double` is a stunt double. It actually stands in the place of a real thing.
 
- <div align="center">
+<div align="center">
 
 ![actors-stunt-doubles-fb110-png__700](https://github.com/devrath/Droid-Testing-kit/assets/1456191/36bb5cad-fd41-4955-afa7-441e5f541512)
 
@@ -21,5 +21,12 @@ A `test double` is a stunt double. It actually stands in the place of a real thi
 
 
 ## `Types of test double`
-![screen_flow](https://github.com/devrath/Droid-Testing-kit/assets/1456191/cf672314-0b33-4522-9a5e-85d06447956c)
+
+<div align="center">
+
+![screen_flow](https://github.com/devrath/Droid-Testing-kit/assets/1456191/92004b99-ecd9-4594-9af1-0748434cc206)
+</div>
+
+
+
 

@@ -11,6 +11,7 @@
 | [What makes a good test](https://github.com/devrath/Droid-Testing-kit/wiki/What-makes-a-good-test) |
 | [Ambigious questions on tests](https://github.com/devrath/Droid-Testing-kit/wiki/Ambiguous-questions-on-tests) |
 | [How to know what to test](https://github.com/devrath/Droid-Testing-kit/wiki/How-to-know-what-to-test) |
+| [Types of assertions](https://github.com/devrath/Droid-Testing-kit/wiki/Types-of-assertions) |
 
 </div>
 

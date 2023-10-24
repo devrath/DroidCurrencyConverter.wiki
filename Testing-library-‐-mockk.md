@@ -3,7 +3,7 @@
 | **`Contents`** |
 | ------------------------ |
 | [Projects official Github](https://mockk.io/) |
-| [How it is useful]() |
+| [How it is useful](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#how-it-is-useful) |
 </div>
 
 ## `How it is useful`

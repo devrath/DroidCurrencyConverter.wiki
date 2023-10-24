@@ -45,9 +45,10 @@
 
 <div align="center">
 
-| **`Libraries Contents`** |
+| **`Useful libraries and methodologies`** |
 | ------------------------ |
 | [assertk](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-assertk) |
+| [Test data generators](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-Methodology-%E2%80%90-Test-data-generators) |
 
 </div>
 

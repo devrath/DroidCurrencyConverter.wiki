@@ -2,9 +2,10 @@
   
 | **`Contents`** |
 | ------------------------ |
-| [Projects official Github](https://mockk.io/) |
-| [How it is useful](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#how-it-is-useful) |
-| [When we use relaxed param in mockk](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#when-we-use-relaxed-param-in-mockk) |
+| [`Projects official Github`](https://mockk.io/) |
+| [`How it is useful`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#how-it-is-useful) |
+| [`When we use relaxed param in mockk`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#when-we-use-relaxed-param-in-mockk) |
+| [`When to use every{ ... } and when to use coEvery{ ... }`](https://mockk.io/) |
 
 </div>
 
@@ -18,4 +19,5 @@
 * When `relaxed=true` is used the framework will give random values like `empty`, `false`, etc .. for the functions that contain return types otherwise the return types are not provided, and the mocked instance bay gives an error while running the test.
 * Also we use this when we need the instance and do not bother with specific return types so random return types are fine.
 
-
+## `When to use every{ ... } and when to use coEvery{ ... }`
+* When 

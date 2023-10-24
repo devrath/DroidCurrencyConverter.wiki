@@ -14,6 +14,11 @@
 * When using `mocks`, When the production code changes there needs to be changes in the test code as well
 * But when we use fakes, We just need to visit the fake class and modify the changes, and no need to change the test class
 
+## `Important points`
+### Be mindful not to modify the fakes while testing
+* Say you have built the fake and have passed the fake to a `class-implementation`, Now we need to use the `class-implementation-instance` to modify or call the functionalities and not the fake class that is used.
+* So our focus is the `SUT`.
+
 ## `Code`
 **`Cache.kt`**
 ```kotlin
@@ -50,7 +55,7 @@ open class LoginServiceImpl : LoginService {
 ```
 **`LoginServiceImplFake.kt`**
 ```kotlin
-class LoginServiceImplDummy : LoginServiceImpl() {
+class LoginServiceImplFake : LoginServiceImpl() {
       override fun connectToServer() {
         super.connectToServer()
     }

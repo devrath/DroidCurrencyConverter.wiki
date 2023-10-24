@@ -4,7 +4,7 @@
 | ------------------------ |
 | [Projects official Github](https://mockk.io/) |
 | [How it is useful](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#how-it-is-useful) |
-| [How it is useful]() |
+| [When we use relaxed param in mockk]() |
 
 </div>
 
@@ -13,3 +13,4 @@
 * There is another way where we can mock it. 
 * Basically mocking involves using a `mirror version` of the `actual class implementation` and once it is mirrored we can make the methods of that particular class behave as we want so that when the `implementation` of the class is used in another class they return or respond in a particular way.
 
+## `When we use relaxed param in mockk`

@@ -35,7 +35,7 @@
 | [Test double - Dummy](https://github.com/devrath/Droid-Testing-kit/wiki/Test-Double-%E2%80%90-Dummy) |
 | [Test double - Stub](https://github.com/devrath/Droid-Testing-kit/wiki/Test-Double-%E2%80%90-Stub) |
 | [Test double - Mock](https://github.com/devrath/Droid-Testing-kit/wiki/Test-double-%E2%80%90-Mock) |
-| [Test double - Spy]() |
+| [Test double - Spy](https://github.com/devrath/Droid-Testing-kit/wiki/Test-double-%E2%80%90-Spy) |
 | [Test double - Fake](https://github.com/devrath/Droid-Testing-kit/wiki/Test-Double-%E2%80%90-Fake) |
 
 </div>

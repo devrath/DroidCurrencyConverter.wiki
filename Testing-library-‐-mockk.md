@@ -5,7 +5,7 @@
 | [`Projects official Github`](https://mockk.io/) |
 | [`How it is useful`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#how-it-is-useful) |
 | [`When we use relaxed param in mockk`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#when-we-use-relaxed-param-in-mockk) |
-| [`When to use every{ ... } and when to use coEvery{ ... }`](https://mockk.io/) |
+| [`When to use every{ ... } and when to use coEvery{ ... }`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#when-to-use-every---and-when-to-use-coevery--) |
 
 </div>
 
@@ -20,4 +20,5 @@
 * Also we use this when we need the instance and do not bother with specific return types so random return types are fine.
 
 ## `When to use every{ ... } and when to use coEvery{ ... }`
-* When 
+* When normal functions are to be invoked we used `every { }`
+* When sus[end functions are involved , We use `coEvery{ ... }`

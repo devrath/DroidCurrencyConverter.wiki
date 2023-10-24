@@ -6,6 +6,7 @@
 | [`How it is useful`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#how-it-is-useful) |
 | [`When we use relaxed param in mockk`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#when-we-use-relaxed-param-in-mockk) |
 | [`When to use every{ ... } and when to use coEvery{ ... }`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#when-to-use-every---and-when-to-use-coevery--) |
+| [Mocking a class that is not accessible directly via the constructor of an implementation]() |
 | [Code](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#code) |
 | [Test cases](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#testcases) |
 
@@ -24,6 +25,9 @@
 ## `When to use every{ ... } and when to use coEvery{ ... }`
 * When normal functions are to be invoked we used `every { ... }`
 * When sus[end functions are involved , We use `coEvery{ ... }`
+
+## `Mocking a class that is not accessible directly via the constructor of an implementation`
+...
 
 ## `Code`
 **`ProductApi.kt`**
@@ -45,6 +49,10 @@ class ProductRepositoryImpl(
 
     override suspend fun purchaseProducts(products: List<Product>): Result<Unit> {
         return try {
+            // Observe that we cannot pass the custom Product in constructor since the functionality does not provide it
+            val custProduct = CustomProduct(id = 1, name = "Power Ranger", price = 10.9)
+            println(custProduct.name)
+
             productApi.purchaseProducts(
                 products = ProductsDto(products)
             )
@@ -160,6 +168,44 @@ class ProductRepositoryImplTest {
                 LogParam("message", "Test Message")
             )
         }
+
+    }
+
+
+
+    @Test
+    fun `Mock object that you don't have access to , Exception is logged`() = runBlocking {
+        // Call the API and make it to generate exception mentioned whenever the api is used with any input
+        coEvery {
+            api.purchaseProducts(any())
+        } throws mockk<HttpException>(){
+            // <---- This describes how this Http Mock should behave ---->
+            // On the exception, The code() block should return 404 error
+            every { code() } returns 404
+            // On the exception, THe message() block should return
+            every { message() } returns "Test Message"
+        }
+
+        // Observe the output instead of `power rangers` the output `thunder cats` is printed
+        mockkConstructor(CustomProduct::class)
+        every { anyConstructed<CustomProduct>().name  } returns "Thunder cats"
+
+        // Now the result must return specific error based on what we assert
+        val result = sut.purchaseProducts(listOf())
+
+        // Check if the failure is true
+        assertThat(result.isFailure).isTrue()
+
+        // Check if the logger event was triggered when error had occured
+        verify {
+
+            logger.logEvent(
+                "http_error",
+                LogParam("code", 404),
+                LogParam("message", "Test Message")
+            )
+        }
+
     }
 }
 ```

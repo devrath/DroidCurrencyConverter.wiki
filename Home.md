@@ -3,13 +3,14 @@
 
  <div align="center">
   
-| **`Theory Contents`** |
+| **`Concepts`** |
 | ------------------------ |
 | [Why testing is needed](https://github.com/devrath/Droid-Testing-kit/wiki/Why-is-testing-is-needed) |
 | [Structure of a test case](https://github.com/devrath/Droid-Testing-kit/wiki/Structure-of-a-test-case) |
 | [Types of tests](https://github.com/devrath/Droid-Testing-kit/wiki/Types-of-tests) |
 | [What makes a good test](https://github.com/devrath/Droid-Testing-kit/wiki/What-makes-a-good-test) |
 | [Ambigious questions on tests](https://github.com/devrath/Droid-Testing-kit/wiki/Ambiguous-questions-on-tests) |
+| [How to know what to test](https://github.com/devrath/Droid-Testing-kit/wiki/How-to-know-what-to-test) |
 
 </div>
 

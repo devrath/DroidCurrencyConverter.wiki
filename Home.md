@@ -20,6 +20,7 @@
 | [Junit5 - Setup](https://github.com/devrath/Droid-Testing-kit/wiki/JUnit%E2%80%905-%E2%80%90-Setup) |
 | [Junit5 - Repeated tests](https://github.com/devrath/Droid-Testing-kit/wiki/Junit5-%E2%80%90-Repeated-tests) |
 | [Junit5 - Parameterized tests](https://github.com/devrath/Droid-Testing-kit/wiki/Junit5-%E2%80%90-Parameterized-Tests) |
+| [Junit5 - Testing private function](https://github.com/devrath/Droid-Testing-kit/wiki/Junit5-%E2%80%90-Testing-private-functions) |
 
 </div>
 

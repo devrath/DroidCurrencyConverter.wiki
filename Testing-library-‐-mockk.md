@@ -6,9 +6,9 @@
 | [`How it is useful`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#how-it-is-useful) |
 | [`When we use relaxed param in mockk`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#when-we-use-relaxed-param-in-mockk) |
 | [`When to use every{ ... } and when to use coEvery{ ... }`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#when-to-use-every---and-when-to-use-coevery--) |
-| [Mocking a class that is not accessible directly via the constructor of an implementation](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#mocking-a-class-that-is-not-accessible-directly-via-the-constructor-of-an-implementation) |
-| [Code](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#code) |
-| [Test cases](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#testcases) |
+| [`Mocking a class that is not accessible directly via the constructor of an implementation`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#mocking-a-class-that-is-not-accessible-directly-via-the-constructor-of-an-implementation) |
+| [`Code`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#code) |
+| [`Test cases`](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk#testcases) |
 
 </div>
 

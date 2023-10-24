@@ -7,6 +7,9 @@
 * Precise
 * Speed
 * Comprehensive
+* Low coupling and high cohesion 
+* Using abstraction
+* Having a way to provide different implementations for the abstraction
 
 #### `Clear and concise`
 * The test case should be easily readable so that it can be easily understood.
@@ -28,5 +31,14 @@
 #### `Speed`
 * A good test runs as fast as possible.
 
-#### `Comprensive`
+#### `Comprehensive`
 * Tests must include all the scenarios and test cases.
+
+### `Low coupling and high cohesion`
+* With the above points we can achieve low coupling and high cohesion 
+
+### `Using abstraction`
+* Sometimes one piece of code needs to communicate with another piece of code, In such a scenario abstraction can be used to manage this.
+
+### `Having a way to provide different implementations for the abstraction`
+* Even though you have proper abstraction, Sometimes it's difficult to maintain the abstraction without having `dependency injection`, A way you can provide different implementations to the class via `constructor`.

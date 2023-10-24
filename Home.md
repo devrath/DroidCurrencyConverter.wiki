@@ -36,7 +36,7 @@
 | [Test double - Stub](https://github.com/devrath/Droid-Testing-kit/wiki/Test-Double-%E2%80%90-Stub) |
 | [Test double - Mock]() |
 | [Test double - Spy]() |
-| [Test double - Fake]() |
+| [Test double - Fake](https://github.com/devrath/Droid-Testing-kit/wiki/Test-Double-%E2%80%90-Fake) |
 
 </div>
 

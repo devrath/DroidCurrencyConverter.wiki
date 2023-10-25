@@ -50,7 +50,7 @@ class UserApiFake : UserApi {
 }
 ```
 
-**`UserRepositoryImpl.kt`
+**`UserRepositoryImpl.kt`**
 ```kotlin
 class UserRepositoryImpl(
     private val api: UserApi

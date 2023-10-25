@@ -28,5 +28,19 @@ A `test double` is a stunt double. It actually stands in the place of a real thi
 </div>
 
 
+## `When to use mocks and when to use fakes`
+#### `When Mocks are used`
+* They are used when there is no easy way to verify a specific piece of code is executed.
+* It is used when we need to test legacy code. Scenarios like when you don't have proper abstraction
+* Testing the code that you do not own like third-party code that you cannot access
 
+#### `When Fakes are Used`
+* It is used to verify real-world production behavior in a simplified way.
+* One example is instead of using persistence storage, We use an in-memory list.
 
+#### `More observations`
+* Sometimes when you use mock and write the test cases, the production code gets extended with new functionalities
+* The test cases might fail because the new functionalities are not mocked.
+* But using a `fake` you are forced to implement all the new implementations since the interface enforces that.
+* Overusing the mocks is always not good so just use it absolutely when necessary.
+* So if the code is `legacy code` and `code that you do not own` we can use the mocks else always go for `fakes`.

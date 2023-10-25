@@ -13,4 +13,4 @@
 ```kotlin
 Module with the Main dispatcher had failed to initialize. For tests Dispatchers.setMain from kotlinx-coroutines-test module can be used
 ```
-**`ERROR OBSERVED`**:-> The coroutines are to be run on `main-dispatcher`, But the point to note here is that the `main-dispatcher` is associated with `main-thread-looper`, The main thread is associated with an android device and the this is not available when unit tests are run , So we face this error
+**`ERROR REASON`**:-> The coroutines are to be run on `main-dispatcher`, But the point to note here is that the `main-dispatcher` is associated with `main-thread-looper`, The main thread is associated with an android device and the this is not available when unit tests are run , So we face this error

@@ -60,7 +60,7 @@
 
 | **`Testing Async coroutines`** |
 | ------------------------ |
-| [Why testing async code blocks is hard](https://github.com/devrath/Droid-Testing-kit/wiki/Async-Testing-%E2%80%90-Why-testing-async-code-blocks-is-hard) |
+| [Testing async code blocks](https://github.com/devrath/Droid-Testing-kit/wiki/Async-Testing-%E2%80%90-Why-testing-async-code-blocks-is-hard) |
 
 </td><td>
 

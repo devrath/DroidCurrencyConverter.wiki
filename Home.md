@@ -2,49 +2,11 @@
 <h1 align="center">Welcome to the Droid-Testing-kit wiki!</h1>
 
 
+
+<div align="center">
+
 <table> <tr><td>
 
-|Table 1| Middle | Table 2|
-|--|--|--|
-|a| not b|and c |
-
-</td><td>
-
-|b|1|2|3| 
-|--|--|--|--|
-|a|s|d|f|
-
-</td><td>
-
-|b|1|2|3| 
-|--|--|--|--|
-|a|s|d|f|
-
-</td><td>
-
-|b|1|2|3| 
-|--|--|--|--|
-|a|s|d|f|
-
-</td><td>
-
-|b|1|2|3| 
-|--|--|--|--|
-|a|s|d|f|
-
-</td><td>
-
-|b|1|2|3| 
-|--|--|--|--|
-|a|s|d|f|
-
-
-</td></tr> </table>
-
-
-
- <div align="center">
-  
 | **`Concepts`** |
 | ------------------------ |
 | [Why testing is needed](https://github.com/devrath/Droid-Testing-kit/wiki/Why-is-testing-is-needed) |
@@ -55,11 +17,7 @@
 | [How to know what to test](https://github.com/devrath/Droid-Testing-kit/wiki/How-to-know-what-to-test) |
 | [Types of assertions](https://github.com/devrath/Droid-Testing-kit/wiki/Types-of-assertions) |
 
-</div>
-
-<div align="center">
-
-
+</td><td>
 
 | **`Setup Junit5 Contents`** |
 | ------------------------ |
@@ -68,9 +26,7 @@
 | [Junit5 - Parameterized tests](https://github.com/devrath/Droid-Testing-kit/wiki/Junit5-%E2%80%90-Parameterized-Tests) |
 | [Junit5 - Testing private function](https://github.com/devrath/Droid-Testing-kit/wiki/Junit5-%E2%80%90-Testing-private-functions) |
 
-</div>
-
-<div align="center">
+</td><td>
 
 | **`Test Doubles`** |
 | ------------------------ |
@@ -81,11 +37,17 @@
 | [Test double - Spy](https://github.com/devrath/Droid-Testing-kit/wiki/Test-double-%E2%80%90-Spy) |
 | [Test double - Fake](https://github.com/devrath/Droid-Testing-kit/wiki/Test-Double-%E2%80%90-Fake) |
 
+
+
+</td></tr> </table>
+
 </div>
 
 
 
 <div align="center">
+
+<table> <tr><td>
 
 | **`Useful libraries and methodologies`** |
 | ------------------------ |
@@ -93,14 +55,13 @@
 | [Library ‐ mockk](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-library-%E2%80%90-mockk) |
 | [Methodology - Test data generators](https://github.com/devrath/Droid-Testing-kit/wiki/Testing-Methodology-%E2%80%90-Test-data-generators) |
 
-</div>
-
-
-<div align="center">
+</td><td>
 
 | **`UnitTest Contents`** |
 | ------------------------ |
 | [Test Structure](https://github.com/devrath/Droid-Testing-kit/wiki/Unit-Test-%E2%80%90-Basic-test-structure) |
 
-</div>
+</td></tr> </table>
 
+
+</div>

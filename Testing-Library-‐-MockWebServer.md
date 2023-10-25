@@ -7,6 +7,9 @@
 #### **`How it is useful`**
 * It is like an offline web server that we can use to write tests.
 * When we are testing the app, We do not want to interact with `real-api` and use the real web server.
-* Sometimes the `API's` take longer time to respond and we want to execute our tests fast.
-* If there is no internet connection then the test cases will fail, so this should not happen and the test cases should fail only if any issues in source code.
+* Sometimes the `API's` take a longer time to respond and we want to execute our tests fast.
+* If there is no internet connection then the test cases will fail, so this should not happen and the test cases should fail only if any issues in the source code.
 
+#### **`Testing a network API`**
+* Using a MockWebServer we can test retrofit API's because. We can mock real responses by passing to them and check what is the behaviour.
+* It's very handy to test API-specific functionality.

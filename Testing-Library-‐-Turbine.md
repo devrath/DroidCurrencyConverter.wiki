@@ -40,7 +40,9 @@ class ProfileViewModel(
     }
 }
 ``
+
 ## `TestCase`
+
 ```kotlin
 @Test
 fun `Test loading state updates`() = runTest{

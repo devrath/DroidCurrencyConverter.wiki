@@ -10,4 +10,52 @@
 ## `Library`
 * [**Github**](https://github.com/cashapp/turbine)
 
+## `Code`
+**ProfileViewModel.kt**
+```kotlin
+class ProfileViewModel(
+    private val repository: UserRepository,
+    savedStateHandle: SavedStateHandle
+): ViewModel() {
 
+    private val userId = savedStateHandle.get<String>("userId")
+
+    private val _state = MutableStateFlow(ProfileState())
+    val state = _state.asStateFlow()
+
+    fun loadProfile() {
+        viewModelScope.launch {
+            userId?.let { id ->
+                _state.update { it.copy(isLoading = true) }
+
+                val result = repository.getProfile(id)
+
+                _state.update { it.copy(
+                    profile = result.getOrNull(),
+                    errorMessage = result.exceptionOrNull()?.message,
+                    isLoading = false
+                ) }
+            }
+        }
+    }
+}
+``
+## `TestCase`
+```kotlin
+@Test
+fun `Test loading state updates`() = runTest{
+        viewModel.state.test {
+            // This will suspend the test case until there is emission of first item
+            val emission1 = awaitItem()
+            assertThat(emission1.isLoading).isFalse()
+            // Perform next action in the view-model
+            viewModel.loadProfile()
+            // Check the next emission -- Until the next emission the test block is blocked
+            val emission2 = awaitItem()
+            assertThat(emission2.isLoading).isTrue()
+            // Check the next emission which is final emission
+            val emission3 = awaitItem()
+            assertThat(emission3.isLoading).isFalse()
+        }
+}
+```

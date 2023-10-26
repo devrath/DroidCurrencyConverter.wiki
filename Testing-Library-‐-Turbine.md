@@ -39,7 +39,7 @@ class ProfileViewModel(
         }
     }
 }
-``
+```
 
 ## `TestCase`
 

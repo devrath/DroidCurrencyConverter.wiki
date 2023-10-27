@@ -80,5 +80,5 @@
 ## `Instrumentation Testing`
 
 * [Concepts of Integration testing](https://github.com/devrath/Droid-Testing-kit/wiki/Concepts-of-Instrumentation-Testing)
-
+* [Testing individual composable](https://github.com/devrath/Droid-Testing-kit/wiki/UiTesting-%E2%80%90-Testing-a-individual-composable)
 

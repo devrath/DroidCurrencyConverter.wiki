@@ -79,6 +79,6 @@
 
 ## `Instrumentation Testing`
 
-
+* [Concepts of Integration testing](https://github.com/devrath/Droid-Testing-kit/wiki/Concepts-of-Instrumentation-Testing)
 
 

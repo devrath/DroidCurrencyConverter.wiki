@@ -5,3 +5,4 @@
 
 ### Testing
 * [Using standard test dispatcher](https://developer.android.com/kotlin/coroutines/test#standardtestdispatcher)
+* [Unit testing the room database](https://medium.com/@wambuinjumbi/unit-testing-in-android-room-361bf56b69c5)

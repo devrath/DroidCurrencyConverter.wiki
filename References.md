@@ -1,3 +1,7 @@
 ## Important links
 * [Scoping the entire view model](https://medium.com/androiddevelopers/easy-coroutines-in-android-viewmodelscope-25bffb605471)
 * [Passing the click action from parent to child composable](https://stackoverflow.com/a/75310539/1083093)
+
+
+### Testing
+* [Using standard test dispatcher](https://developer.android.com/kotlin/coroutines/test#standardtestdispatcher)

@@ -6,3 +6,4 @@
 ### Testing
 * [Using standard test dispatcher](https://developer.android.com/kotlin/coroutines/test#standardtestdispatcher)
 * [Unit testing the room database](https://medium.com/@wambuinjumbi/unit-testing-in-android-room-361bf56b69c5)
+* [Sharing the utils, mocks, fakes from a common module into any feature modules](https://blog.danlew.net/2022/08/16/sharing-code-between-test-modules/)
